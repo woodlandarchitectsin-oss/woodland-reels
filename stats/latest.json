@@ -1,12 +1,12 @@
 {
-  "at": "2026-11-09T09:32+05:30",
+  "at": "2026-11-16T16:43+05:30",
   "account": {
     "id": "17841466763710255",
-    "followers_count": 369,
-    "follows_count": 177,
+    "followers_count": 372,
+    "follows_count": 181,
     "media_count": 53,
     "username": "woodland_architects",
-    "daily_error": "{'message': '(#100) The following metrics (profile_views) should be specified with parameter metric_type=total_value', 'code': 100, 'type': 'OAuthException', 'fbtrace_id': 'AiONWGAOezvRm32DZAEjC6a'}",
+    "daily_error": "{'message': '(#100) The following metrics (profile_views) should be specified with parameter metric_type=total_value', 'code': 100, 'type': 'OAuthException', 'fbtrace_id': 'AA1WbVOeu6YLjol3kLte3ch'}",
     "post_checks": {
       "posts/2026-11-03-monsoon-cracks/meta.json": {
         "id": "18114829316122001",
@@ -31,11 +31,11 @@
       "permalink": "https://www.instagram.com/reel/DfSKeoUDg2t/",
       "timestamp": "2026-11-03T15:06:17+0000",
       "insights": {
-        "reach": 389,
+        "reach": 395,
         "saved": 7,
         "shares": 2,
         "total_interactions": 19,
-        "views": 469
+        "views": 477
       }
     },
     {
@@ -48,11 +48,11 @@
       "permalink": "https://www.instagram.com/reel/DfHs4TsT4jq/",
       "timestamp": "2026-10-30T13:37:13+0000",
       "insights": {
-        "reach": 542,
+        "reach": 564,
         "saved": 1,
-        "shares": 5,
-        "total_interactions": 29,
-        "views": 982
+        "shares": 6,
+        "total_interactions": 30,
+        "views": 1025
       }
     },
     {
@@ -65,11 +65,11 @@
       "permalink": "https://www.instagram.com/reel/DVyZwO7k8Kb/",
       "timestamp": "2026-03-12T14:30:16+0000",
       "insights": {
-        "reach": 5450,
+        "reach": 5451,
         "saved": 4,
         "shares": 12,
         "total_interactions": 73,
-        "views": 7129
+        "views": 7135
       }
     },
     {
@@ -86,7 +86,7 @@
         "saved": 1,
         "shares": 17,
         "total_interactions": 87,
-        "views": 3122
+        "views": 3124
       }
     },
     {
@@ -120,7 +120,7 @@
         "saved": 1,
         "shares": 3,
         "total_interactions": 92,
-        "views": 3742
+        "views": 3743
       }
     },
     {
@@ -182,7 +182,7 @@
       "permalink": "https://www.instagram.com/p/DMR_ACJy2kP/",
       "timestamp": "2025-07-19T07:29:01+0000",
       "insights": {
-        "reach": 240,
+        "reach": 242,
         "saved": 0,
         "shares": 0,
         "total_interactions": 9
@@ -235,7 +235,7 @@
         "saved": 4,
         "shares": 23,
         "total_interactions": 246,
-        "views": 5629
+        "views": 5634
       }
     },
     {
@@ -248,11 +248,11 @@
       "permalink": "https://www.instagram.com/reel/DLT_gfRzk8k/",
       "timestamp": "2025-06-25T05:40:57+0000",
       "insights": {
-        "reach": 1650,
+        "reach": 1652,
         "saved": 0,
         "shares": 6,
         "total_interactions": 76,
-        "views": 2820
+        "views": 2821
       }
     },
     {
@@ -265,7 +265,7 @@
       "permalink": "https://www.instagram.com/p/DLEjjYkzH6F/",
       "timestamp": "2025-06-19T05:47:39+0000",
       "insights": {
-        "reach": 829,
+        "reach": 831,
         "saved": 3,
         "shares": 4,
         "total_interactions": 69
@@ -298,11 +298,11 @@
       "permalink": "https://www.instagram.com/reel/DKZfQsaTdYn/",
       "timestamp": "2025-06-02T12:23:03+0000",
       "insights": {
-        "reach": 1166,
+        "reach": 1168,
         "saved": 1,
         "shares": 2,
         "total_interactions": 42,
-        "views": 2341
+        "views": 2342
       }
     },
     {
@@ -336,7 +336,7 @@
         "saved": 0,
         "shares": 157,
         "total_interactions": 246,
-        "views": 2720
+        "views": 2721
       }
     },
     {
@@ -353,7 +353,7 @@
         "saved": 2,
         "shares": 6,
         "total_interactions": 59,
-        "views": 2906
+        "views": 2907
       }
     },
     {
@@ -370,7 +370,7 @@
         "saved": 2,
         "shares": 13,
         "total_interactions": 92,
-        "views": 3124
+        "views": 3125
       }
     },
     {
@@ -383,11 +383,11 @@
       "permalink": "https://www.instagram.com/reel/DGpncg4zWgq/",
       "timestamp": "2025-03-01T08:42:37+0000",
       "insights": {
-        "reach": 2656,
+        "reach": 2659,
         "saved": 2,
         "shares": 1,
         "total_interactions": 109,
-        "views": 4357
+        "views": 4360
       }
     },
     {
@@ -421,7 +421,7 @@
         "saved": 0,
         "shares": 4,
         "total_interactions": 128,
-        "views": 5546
+        "views": 5547
       }
     },
     {
@@ -438,7 +438,7 @@
         "saved": 1,
         "shares": 6,
         "total_interactions": 92,
-        "views": 4387
+        "views": 4388
       }
     }
   ]
