@@ -13,7 +13,8 @@ if '+' in VOICE or ':' in VOICE:  # blend, e.g. "hm_omega:0.6+am_michael:0.4"
 END = spec.get('end_lines', ["This is Woodland Architects, Mangalore.", "Follow for more smart home design."])
 SAY = {"Mangalore": "mango lore", "AC": "A C", "3": "three", "2": "two", "4": "four", "5": "five", "10": "ten"}
 SAY.update(spec.get('say', {}))  # display token -> words spoken (for alignment)
-TTS_FIX = spec.get('tts_fix', {})  # raw text replacements before speech, e.g. {"AC": "A.C."}
+TTS_FIX = spec.get('tts_fix', {})
+PHON = spec.get("phonemes", {})  # word -> IPA override, e.g. {"Mangaluru": "mˈʌŋɡʌlˌuːɹuː"}
 DEC = Decoder(samprate=16000)
 def norm(w): return re.sub(r"[^a-z']", "", w.lower())
 def spoken(tok):
@@ -31,7 +32,16 @@ for sec, line in L:
     txt = line
     for a, b in TTS_FIX.items(): txt = txt.replace(a, b)
     txt = re.sub(r'\bAC\b', 'A.C.', txt).replace('3-', 'three-')
-    a, sr = k.create(txt, voice=VOICE, speed=SPEED, lang='en-us')
+    hits = [w for w in PHON if w in txt]
+    if hits:
+        ph = k.tokenizer.phonemize(txt, 'en-us')
+        for w in hits:
+            dflt = k.tokenizer.phonemize(w, 'en-us')
+            if dflt in ph: ph = ph.replace(dflt, PHON[w])
+            else: print('PHONEME MISS:', w, dflt, '|', ph)
+        a, sr = k.create(ph, voice=VOICE, speed=SPEED, lang='en-us', is_phonemes=True)
+    else:
+        a, sr = k.create(txt, voice=VOICE, speed=SPEED, lang='en-us')
     idx = np.where(np.abs(a) > .01)[0]; a = a[max(0, idx[0] - 200):idx[-1] + 800]
     toks = line.replace('-', ' ').split()
     al = [spoken(x) for x in toks]

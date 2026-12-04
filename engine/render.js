@@ -11,7 +11,7 @@ if (SPEC0.images) fs.mkdirSync(WD + '/.img', { recursive: true });
 const IMGS = Object.entries(SPEC0.images || {}).map(([k, f]) => {
   const src = path.resolve(WD, f), png = /\.png$/i.test(f), out = `${WD}/.img/${k}.${png ? 'png' : 'jpg'}`;
   if (!fs.existsSync(out) || fs.statSync(out).mtimeMs < fs.statSync(src).mtimeMs)
-    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', src, '-vf', "scale='min(1600,iw)':-2", ...(png ? [] : ['-q:v', '3']), out]);
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', src, '-vf', `scale='min(${SPEC0.img_max || 1600},iw)':-2`, ...(png ? [] : ['-q:v', '3']), out]);
   return [k, `data:image/${png ? 'png' : 'jpeg'};base64,` + b64(out)];
 });
 const html = `<!doctype html><html><head><style>
